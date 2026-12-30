@@ -83,10 +83,14 @@ to print.
 
 ## Rods, sag and cost
 
-One level holds about 12 kg. That is two brackets at about 6 kg each with
-roughly 2x structural margin, so a full row of nine 1 kg spools, or count
-3 kg spools by weight. Rod strength is never the limit. PVC runs at about
-2 MPa against a 50 MPa allowable. Stiffness is the limit, because a rod
+I used to say one level holds about 12 kg, two brackets at 6 kg each with a
+2x margin. I never tested that, and a
+[design review in December 2026](docs/design-review-2026-12/README.md) says it
+is too much to leave on the printed hooks for years. A constant load of about
+1 kg per bracket is closer to right for the hook in `exports/`. A deeper hook
+gets that to about 2 kg, and a steel blade to 6 kg.
+
+Rod strength is never the limit. PVC runs at about 2 MPa against a 50 MPa allowable. Stiffness is the limit, because a rod
 that sags forms a shallow valley and the spools slowly roll toward the
 middle of it.
 
@@ -115,16 +119,17 @@ flanges bump the rod ends now and then while loading.
 - Brackets lie on their flat side, rod axes vertical in the slicer, so the
   layer planes line up with the load. Do not print one standing up. That
   puts a layer seam across every hook lip.
-- ASA if your printer is enclosed. PETG otherwise, and it is completely
-  adequate. The hooks live under constant tension, so what matters is
-  creep and brittle fracture. ASA creeps less than PETG over months and
-  stays ductile. PLA creeps too much. Carbon fibre blends are stiff but
+- PETG. The hooks live under constant tension, so what matters is
+  creep and brittle fracture. I used to say ASA creeps less than PETG, but
+  the design review had it the other way around for a load that never comes
+  off, so I am not sure any more. PLA creeps too much. Carbon fibre blends
+  are stiff but
   brittle in exactly the thin blade sections that must not snap. The
   180 mm bracket fits a 250 x 220 bed on its side with room to spare.
 - Four or more perimeters, 40% infill or more.
-- Load rating is about 6 kg per bracket. A full level is about 10 kg
-  across two brackets. At that load the top hook row sees about 90 N of
-  tension, roughly a 2x margin in PETG.
+- At 6 kg per bracket the top hook alone sees about 79 N of pull. See the
+  [design review](docs/design-review-2026-12/README.md) before you load it
+  that far.
 - End caps in ASA or PETG, flange down, no supports. The ribs are the
   press fit, so give them three or more walls rather than trusting infill.
 - Label clips in PETG. They carry a label, not a load. 0.2 mm layers and
