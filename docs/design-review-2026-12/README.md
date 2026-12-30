@@ -63,9 +63,9 @@ The hook is 18 mm tall, so it still passes the script's own check against the
 19.05 mm slot, but only just. The bracket sits 5 mm higher on the upright and
 unhooks after a 7 mm lift instead of 12.
 
-I printed a two hook test piece and it works in my uprights. The script has the
-new sizes now, but I have not rebuilt the parts, so `cad/` and `exports/` still
-hold the original hook. No bracket has been printed with the new one.
+I printed a two hook test piece and it works in my uprights. The bracket and
+the slot gauge in `cad/` and `exports/` were rebuilt with it on December 30,
+2026. No bracket has been printed with the new one.
 
 ### Tried and dropped
 

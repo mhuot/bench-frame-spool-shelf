@@ -52,7 +52,7 @@ Your uprights may differ from mine, so the gauge is still the first thing
 to print.
 
 1. Print `slot_gauge.stl` flat on its side and hook it into the upright.
-   The blades should enter the slots, drop about 14 mm and sit flush with
+   The blades should enter the slots, drop about 7 mm and sit flush with
    no rock. If it binds or rattles, edit `SLOT_WIDTH` or
    `FACE_METAL_THICKNESS` at the top of `scripts/build_rod_bracket.py`,
    rebuild, print again.
@@ -86,9 +86,10 @@ to print.
 I used to say one level holds about 12 kg, two brackets at 6 kg each with a
 2x margin. I never tested that, and a
 [design review in December 2026](docs/design-review-2026-12/README.md) says it
-is too much to leave on the printed hooks for years. A constant load of about
-1 kg per bracket is closer to right for the hook in `exports/`. A deeper hook
-gets that to about 2 kg, and a steel blade to 6 kg.
+is too much to leave on the printed hooks for years. Brackets printed before
+December 30, 2026 have the original hook, and those should stay under 1 kg
+each. The deeper hook now in `exports/` gets that to about 2 kg in PETG, and a
+steel blade to 6 kg. I have not load tested any of them.
 
 Rod strength is never the limit. PVC runs at about 2 MPa against a 50 MPa allowable. Stiffness is the limit, because a rod
 that sags forms a shallow valley and the spools slowly roll toward the
