@@ -51,7 +51,7 @@ white marks, cracks or a hook that is opening up.
 | Top hook neck top | 88.0 mm | **89.0 mm** |
 | Throat, lip, blade, chamfer | 3.8, 4.5, 2.4, 1.5 mm | no change |
 
-In `scripts/build_rod_bracket.py` that is three constants.
+In `scripts/build_rod_bracket.py` those are three constants.
 
 ```python
 HOOK_NECK_HEIGHT = 11.0
@@ -63,8 +63,9 @@ The hook is 18 mm tall, so it still passes the script's own check against the
 19.05 mm slot, but only just. The bracket sits 5 mm higher on the upright and
 unhooks after a 7 mm lift instead of 12.
 
-I printed a two hook test piece and it works in my uprights. The scripts have
-not been changed yet, and no bracket has been printed with this hook.
+I printed a two hook test piece and it works in my uprights. The script has the
+new sizes now, but I have not rebuilt the parts, so `cad/` and `exports/` still
+hold the original hook. No bracket has been printed with the new one.
 
 ### Tried and dropped
 

@@ -59,9 +59,11 @@ SLOT_PITCH_VERTICAL = 25.4  # 1" centre-to-centre, measured
 FACE_METAL_THICKNESS = 2.0
 HOOK_TAB_WIDTH = SLOT_WIDTH - 0.8  # blade, 0.8 narrower than the slot
 HOOK_THROAT = FACE_METAL_THICKNESS + 1.8  # widened after the first gauge
-HOOK_NECK_HEIGHT = 5.0
+# Deepened from 5.0, with the drop cut from 12.0 so it still enters the slot.
+# See docs/design-review-2026-12/README.md.
+HOOK_NECK_HEIGHT = 11.0
 HOOK_LIP_THICKNESS = 4.5
-HOOK_LIP_DROP = 12.0
+HOOK_LIP_DROP = 7.0
 HOOK_LIP_CHAMFER = 1.5
 HOOK_ROWS = 4
 assert HOOK_NECK_HEIGHT + HOOK_LIP_DROP < SLOT_HEIGHT - 1.0, "hook will not enter"
@@ -71,7 +73,7 @@ PLATE_HEIGHT = 90.0
 BRACKET_WIDTH = 24.0  # fits inside the 25.4 gap between centre-upright columns
 GAUGE_PLATE_THICKNESS = 5.0
 COUPON_WIDTH = 8.0
-TOP_HOOK_NECK_TOP = PLATE_HEIGHT - 2.0
+TOP_HOOK_NECK_TOP = PLATE_HEIGHT - 1.0
 
 ROD_OUTER_DIAMETER = 33.4  # 1" schedule 40 PVC
 SADDLE_CLEARANCE = 0.8
